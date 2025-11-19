@@ -1,0 +1,15 @@
+{
+  "endpoints": {
+    "login": "/login",
+    "register": "/register",
+
+    "addMovie": "/movies",
+    "getAllMovies": "/movies",
+    "getMovieById": "/movies/:movieId",
+    "updateMovie": "/movies/:movieId",
+    "deleteMovie": "/movies/:movieId",
+
+    "addMovieComment": "/movies/:movieId/comments",
+    "getMovieComments": "/movies/:movieId/comments"
+  }
+}
